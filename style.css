@@ -1,0 +1,38 @@
+body {
+  font-family: 'Poppins', cursive;
+}
+
+.custom-bg {
+  background: linear-gradient(135deg, #fcbad3, #f3e3e5, #f6abb6);
+}
+
+.custom-btn {
+  background: linear-gradient(135deg, #e6bbcb, #e08995, #e4bec4);
+}
+
+
+/* Gatito animado */
+.cat {
+  position: absolute;
+  bottom: 20px;
+  left: -150px; /* empieza fuera de la pantalla */
+  width: 100px;
+  animation: moveCat 12s linear infinite;
+  z-index: 5; /* debajo de la card */
+}
+
+@keyframes moveCat {
+  0%   { left: -150px; }
+  100% { left: 100vw; } /* cruza toda la pantalla */
+}
+
+input[type="radio"]:checked {
+    accent-color: pink; /* Color rosado */
+    
+}
+
+.card-glow {
+    border-radius: 20px;
+    box-shadow: 0 0 10px #ff69b4, 0 0 20px, 0 0 30px #ff1493;
+}
+
